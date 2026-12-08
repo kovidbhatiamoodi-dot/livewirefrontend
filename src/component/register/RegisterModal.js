@@ -39,7 +39,7 @@ const EVENTS = {
 const ROUNDS = [
   { key: "mumbai_offline", city: "Mumbai", when: "5th December", mode: "Offline" },
   { key: "goa_offline", city: "Goa", when: "6th December", mode: "Offline" },
-  { key: "online", city: "Online", when: "Till 5th December", mode: "Video submission" },
+  { key: "online", city: "Online", when: "Till 10th December", mode: "Video submission" },
 ];
 
 const EMPTY = {
